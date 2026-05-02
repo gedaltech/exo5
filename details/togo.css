@@ -1,0 +1,169 @@
+.princi {
+    display: flex;
+}
+
+.situationgeo {
+    display: flex;
+}
+
+#position1 {
+    width: 70px;
+    height: 70px;
+}
+
+#globetogo {
+    height: 100px;
+    width: 100px;
+    display: flex;
+    margin-left: 7rem;
+    justify-content: center;
+    justify-items: center;
+    
+}
+
+.superficie {
+    display: flex;
+    /* justify-content: center;
+    justify-items: center; */
+    margin-left: 5rem;
+}
+#iconedescri{
+    width: 30px;
+    height: 30px;
+    border-radius: 2rem;
+    background-color: rgb(124, 243, 124);
+    padding: 0.3rem;
+}
+
+.natture {
+    display: flex;
+    
+}
+
+.nature {
+    display: flex;
+
+}
+
+#tourisme {
+    width: 200px;
+    height: 150px;
+    border-radius: 1rem;
+}
+
+.entete02 {
+    display: flex;
+    background-color: beige;
+}
+
+#drapeautogolai1 {
+    height: 130px;
+    width: 130px;
+}
+
+.entete01 {
+    font-size: 1.6rem;
+    line-height: 0.5rem;
+    text-align: center;
+    padding: 1rem;
+    margin-left: 2rem;
+
+}
+
+.entete0 {
+    display: flex;
+   margin-left: 4rem;
+}
+#icondescrip{
+    width: 50px;
+    height: 30px;
+}
+
+.partisec {
+    display: flex;
+}
+
+#icone2 {
+    height: 40px;
+    width: 40px;
+}
+
+.entep3 {
+    display: flex;
+    font-size: 10px;
+}
+
+.img03 {
+    display: flex;
+}
+
+#culturtogo {
+    height: 150px;
+    width: 150px;
+    margin: 0.5rem;
+}
+
+#togo {
+    width: 400px;
+    height: 930px;
+}
+
+#economie {
+    height: 30px;
+    width: 30px;
+    border-radius: 5rem;
+    background-color: aqua;
+    margin-left: 1.5rem;
+    border-radius: 2rem;
+    background-color: rgb(139, 240, 178);
+}
+
+.ilustrationeco {
+    display: flex;
+}
+
+#modiicone {
+    height: 80px;
+    width: 50px;
+
+}
+
+h2 {
+    margin: 0.5rem;
+}
+
+#textico1 {
+
+    text-align: center;
+}
+
+#text01 {
+    text-align: justify;
+    margin-left: 3rem;
+}
+p{
+    margin-left: 1rem;
+}
+#natu{
+    margin-left: 4rem;
+}
+.infrasec{
+    display: flex;
+}
+#infrostructues{
+    width: 120px;
+    height: 100px;
+    border-radius: 1rem;
+    margin: 0.5rem;
+}
+#rouico{
+    width: 30px;
+    height: 30px;
+    margin-left: 1rem;
+}
+.roico{
+    display: flex;
+}
+.p11 {
+    /* background-color: aquamarine; */
+}
